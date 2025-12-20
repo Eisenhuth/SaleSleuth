@@ -1,12 +1,11 @@
-import Foundation
-import universalis_swift
-import xivapi_swift
-import Rainbow
 import Algorithms
+import Foundation
+import Rainbow
+import xivapi_swift
+@preconcurrency import universalis_swift
 
 @main
-struct Sleuth{
-    
+struct SaleSleuth {
     static func main() async throws {
         
         let universalis = UniversalisClient()
@@ -77,7 +76,7 @@ struct Sleuth{
         var runningTotal = 0
         var itemNames = [Int : String]()
         items?.forEach({ itemNames[$0.row_id] = $0.name })
-                
+        
         for data in matchingData {
             guard let listings = data.listings else { continue }
             let matches = listings.filter ({ retainerNames.contains($0.retainerName ?? "") })
@@ -95,5 +94,6 @@ struct Sleuth{
         } else {
             print("no matches".red)
         }
+        
     }
 }

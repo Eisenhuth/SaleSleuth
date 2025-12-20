@@ -1,13 +1,13 @@
 {
-  "originHash" : "8b4d8038d10b3ab44a9226308f1f1ff789961d33af36271d0a856448072a3412",
+  "originHash" : "db88ed69bbfd1dc381d259896b1494a072bc9e06fd1b2a366772c3bab8bad7ef",
   "pins" : [
     {
       "identity" : "rainbow",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/onevcat/Rainbow",
       "state" : {
-        "revision" : "0c627a4f8a39ef37eadec1ceec02e4a7f55561ac",
-        "version" : "4.1.0"
+        "branch" : "master",
+        "revision" : "105730a688298f763bbb93cdc5ae4a5de8f32371"
       }
     },
     {
@@ -24,26 +24,26 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-numerics.git",
       "state" : {
-        "revision" : "e0ec0f5f3af6f3e4d5e7a19d2af26b481acb6ba8",
-        "version" : "1.0.3"
+        "revision" : "0c0290ff6b24942dadb83a929ffaaa1481df04a2",
+        "version" : "1.1.1"
       }
     },
     {
       "identity" : "universalis-swift",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Eisenhuth/universalis-swift/",
+      "location" : "https://github.com/Eisenhuth/universalis-swift.git",
       "state" : {
         "branch" : "master",
-        "revision" : "ee978d4a47ab0b96c502d57fa340a0de40e1c0bd"
+        "revision" : "5b34ff6799bd15c7b482cb6deda321074acc4fc0"
       }
     },
     {
       "identity" : "xivapi-swift",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Eisenhuth/xivapi-swift",
+      "location" : "https://github.com/Eisenhuth/xivapi-swift.git",
       "state" : {
         "branch" : "master",
-        "revision" : "d3a2220cac092eb64248d73fd971778bdb140d85"
+        "revision" : "543c4f7435979b5033e0641f1495c9a6fff2a544"
       }
     }
   ],
