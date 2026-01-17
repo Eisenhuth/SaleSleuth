@@ -1,15 +1,6 @@
 {
-  "originHash" : "db88ed69bbfd1dc381d259896b1494a072bc9e06fd1b2a366772c3bab8bad7ef",
+  "originHash" : "4f3e41eb43548935543973d0c58aceabc9f592fd156f11f87a8089592a8243a1",
   "pins" : [
-    {
-      "identity" : "rainbow",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/onevcat/Rainbow",
-      "state" : {
-        "branch" : "master",
-        "revision" : "105730a688298f763bbb93cdc5ae4a5de8f32371"
-      }
-    },
     {
       "identity" : "swift-algorithms",
       "kind" : "remoteSourceControl",

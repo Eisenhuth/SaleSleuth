@@ -8,7 +8,6 @@ let package = Package(
         .package(url: "https://github.com/apple/swift-algorithms.git", from: "1.2.0"),
         .package(url: "https://github.com/Eisenhuth/xivapi-swift.git", branch: "master"),
         .package(url: "https://github.com/Eisenhuth/universalis-swift.git", branch: "master"),
-        .package(url: "https://github.com/onevcat/Rainbow", branch: "master")
     ],
     targets: [
         .executableTarget(
@@ -17,7 +16,6 @@ let package = Package(
                 .product(name: "Algorithms", package: "swift-algorithms"),
                 "xivapi-swift",
                 "universalis-swift",
-                "Rainbow"
             ]
         ),
     ]

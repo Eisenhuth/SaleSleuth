@@ -1,6 +1,5 @@
 import Algorithms
 import Foundation
-import Rainbow
 import xivapi_swift
 @preconcurrency import universalis_swift
 
@@ -11,10 +10,8 @@ struct SaleSleuth {
         let universalis = UniversalisClient()
         let xivapi = xivapiClient()
         let maxTasks = 4
-        
-        let textColor = "#F05138"
-        
-        print("enter the World/Data Center on which to check the market".hex(textColor))
+                
+        print("enter the World/Data Center on which to check the market")
         guard let world = readLine() else { exit(0) }
         guard let worlds = await universalis.getWorlds().result else { print("could not get worlds, exiting"); exit(0) }
         guard let datacenters = await universalis.getDataCenters().result else { print("could not get data centers, exiting"); exit(0) }
@@ -24,7 +21,7 @@ struct SaleSleuth {
             exit(0)
         }
         
-        print("enter the Retainer Names you want to look up (comma separated)".hex(textColor))
+        print("enter the Retainer Names you want to look up (comma separated)")
         guard let input = readLine() else { exit(0) }
         
         if input.isEmpty {
@@ -32,12 +29,12 @@ struct SaleSleuth {
             exit(0)
         }
         
-        print("fetching ItemIDs of marketable items..".hex(textColor))
+        print("fetching ItemIDs of marketable items..")
         let marketableItems = await universalis.getMarketableItems().result
         guard let chunks = marketableItems?.chunks(ofCount: 100) else { exit(0) }
-        print("total marketable items: \(marketableItems?.count ?? 0)".green)
+        print("total marketable items: \(marketableItems?.count ?? 0)")
         
-        print("fetching \(world) market data".hex(textColor))
+        print("fetching \(world) market data")
         
         let marketData = await withTaskGroup(of: [CurrentlyShownView].self) { group in
             var runningTasks = 0
@@ -88,11 +85,11 @@ struct SaleSleuth {
         }
         
         if results.count > 0 {
-            print("-- results: \(results.count) --".green)
+            print("-- results: \(results.count) --")
             results.sorted().forEach { print($0) }
             print("total value: \(runningTotal.formatted(.number)) gil")
         } else {
-            print("no matches".red)
+            print("no matches")
         }
         
     }
